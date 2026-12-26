@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Allow: /Home/Index
+Allow: /Home/privacy_policy
+Allow: /Home/terms
+Allow: /Patient/find_doctor
+Allow: /Patient/nearest_pharmacy
+Allow: /Doctor/doctor_profile
+
+Disallow: /Account/
+Disallow: /Admin/
+Disallow: /Doctor/doctor_dashboard
+Disallow: /Patient/patient_dashboard
+Disallow: /Patient/book_appointment
+Disallow: /Patient/DownloadPrescriptionFile
+Disallow: /Chat/
+
+Sitemap: /sitemap.xml
