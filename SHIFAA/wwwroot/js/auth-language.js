@@ -162,12 +162,15 @@
         if (el.hasAttribute(attr)) el.setAttribute(attr, translate(el.getAttribute(attr), attrMap));
       });
     });
-    const titleParts = document.title.split(' | ');
-    if (titleParts.length === 2) {
-      const pageTitle = translate(titleParts[0], textMap);
-      document.title = `${pageTitle} | ${toEnglish ? 'Shifaa' : 'شفاء'}`;
+    const brandLabel = 'شِفاء | Shifaa';
+    const rawTitle = document.title.trim();
+    const isBrandOnly = /^(شِ?فاء\s*\|\s*Shifaa|Shifaa\s*\|\s*شِ?فاء|شِ?فاء|Shifaa)(\s*[—–-].*)?$/i.test(rawTitle);
+    if (isBrandOnly) {
+      document.title = brandLabel;
     } else {
-      document.title = translate(document.title, textMap);
+      const titleParts = rawTitle.split(' | ');
+      const pageTitle = translate(titleParts[0].trim(), textMap);
+      document.title = `${pageTitle} | شِفاء Shifaa`;
     }
     document.documentElement.lang = toEnglish ? 'en' : 'ar';
     document.documentElement.dir = toEnglish ? 'ltr' : 'rtl';

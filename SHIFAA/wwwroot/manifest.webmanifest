@@ -1,7 +1,7 @@
 {
-  "name": "شِفاء | رعايتك الصحية في مكان واحد",
-  "short_name": "شِفاء",
-  "description": "منصة شِفاء للرعاية الصحية الرقمية: حجز الأطباء، الاستشارات الطبية أونلاين، الروشتات، ومتابعة الصيدليات.",
+  "name": "شِفاء | Shifaa — رعايتك الصحية في مكان واحد",
+  "short_name": "شِفاء | Shifaa",
+  "description": "منصة شِفاء (Shifaa) للرعاية الصحية الرقمية: حجز الأطباء، الاستشارات الطبية أونلاين، الروشتات، ومتابعة الصيدليات.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -17,8 +17,13 @@
       "purpose": "any maskable"
     },
     {
+      "src": "/images/shifaa-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
       "src": "/favicon.ico",
-      "sizes": "48x48",
+      "sizes": "16x16 32x32 48x48",
       "type": "image/x-icon"
     }
   ]

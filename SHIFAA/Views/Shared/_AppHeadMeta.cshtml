@@ -1,7 +1,7 @@
 @{
-    var pageTitle = ViewData["MetaTitle"] as string ?? (ViewData["Title"] as string ?? "شِفاء | رعايتك الصحية في مكان واحد");
+    var pageTitle = ViewData["MetaTitle"] as string ?? (ViewData["Title"] as string ?? "شِفاء | Shifaa — رعايتك الصحية في مكان واحد");
     var description = ViewData["MetaDescription"] as string
-        ?? "منصة شِفاء الصحية الرقمية: احجز طبيبك، تابع استشارتك أونلاين، احتفظ بملفك الطبي وروشتاتك، وأرسل روشتتك لأقرب صيدلية بسهولة وأمان.";
+        ?? "منصة شِفاء (Shifaa) الصحية الرقمية: احجز طبيبك، تابع استشارتك أونلاين، احتفظ بملفك الطبي وروشتاتك، وأرسل روشتتك لأقرب صيدلية بسهولة وأمان.";
     var noIndex = ViewData["NoIndex"] is bool ni && ni;
     var robotsContent = noIndex ? "noindex, nofollow" : "index, follow";
     var req = Context.Request;
@@ -13,11 +13,12 @@
 <meta name="theme-color" content="#087780" />
 <meta name="description" content="@description" />
 <meta name="robots" content="@robotsContent" />
-<meta name="application-name" content="شِفاء - Shifaa" />
-<link rel="icon" type="image/svg+xml" href="~/images/shifaa-icon.svg" />
-<link rel="alternate icon" type="image/x-icon" href="~/favicon.ico" />
-<link rel="apple-touch-icon" href="~/images/shifaa-icon.svg" />
-<link rel="manifest" href="~/manifest.webmanifest" />
+<meta name="application-name" content="شِفاء | Shifaa" />
+<link rel="icon" type="image/svg+xml" href="~/images/shifaa-icon.svg" asp-append-version="true" />
+<link rel="icon" type="image/x-icon" href="~/favicon.ico" asp-append-version="true" />
+<link rel="shortcut icon" href="~/favicon.ico" asp-append-version="true" />
+<link rel="apple-touch-icon" sizes="180x180" href="~/images/shifaa-touch-icon.png" asp-append-version="true" />
+<link rel="manifest" href="~/manifest.webmanifest" asp-append-version="true" />
 @if (!noIndex)
 {
     <link rel="canonical" href="@canonicalUrl" />
