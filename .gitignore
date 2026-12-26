@@ -361,3 +361,13 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Shifaa project-specific exclusions (secrets, runtime uploads, staging copies)
+SHIFAA_GitHub/
+SHIFAA_Deploy/
+App_Data/
+**/wwwroot/uploads/
+*.publishSettings
+*.bak
+SHIFAA/appsettings.Development.json
+SHIFAA/Properties/serviceDependencies*.user

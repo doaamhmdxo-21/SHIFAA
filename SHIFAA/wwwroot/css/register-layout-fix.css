@@ -5,8 +5,7 @@ body.auth-page.register-page {
   min-height: 100vh;
   min-height: 100svh;
   height: auto;
-  overflow-x: hidden;
-  overflow-y: auto;
+  overflow-x: clip;
   background: #102d3b;
 }
 
@@ -219,23 +218,26 @@ body.auth-page.register-page > .auth-stage {
   background: transparent;
 }
 body.auth-page.register-page > .auth-stage > .auth-photo {
-  position: fixed;
+  position: absolute;
   z-index: 0;
   inset: 0;
-  width: 100vw;
-  height: 100vh;
-  height: 100svh;
+  width: 100%;
+  height: 100%;
   min-height: 0;
   background-color: #102d3b;
-  background-size: min(100vw, 2048px) auto !important;
+  background-size: cover !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
   background-attachment: scroll !important;
 }
-body.auth-page.register-page > .footer { position: relative; z-index: 4; }
 body.auth-page.register-page > .footer {
-  background: rgba(10, 35, 47, .76);
-  backdrop-filter: blur(10px);
+  position: relative;
+  z-index: 4;
+  background: rgba(255,255,255,.9);
+  border-top: 1px solid rgba(20,55,70,.09);
+  color: inherit;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
 /* Progressive registration wizard */
@@ -375,14 +377,24 @@ body.auth-page.register-page > .footer {
   will-change: auto !important;
 }
 body.auth-page.register-page > .navbar {
-  position: sticky; top: 0; z-index: 20; flex-shrink: 0;
-  background: rgba(10, 35, 47, .42); backdrop-filter: blur(10px);
-  animation: none !important; transform: none !important; transition: none !important; will-change: auto !important;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  flex: 0 0 auto;
+  background: rgba(255,255,255,.94);
+  border-bottom: 1px solid rgba(20,55,70,.08);
+  box-shadow: 0 6px 24px rgba(16,45,60,.045);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  animation: none !important;
+  transform: none !important;
+  transition: none !important;
+  will-change: auto !important;
 }
 body.auth-page.register-page > .footer {
   position: relative;
   z-index: 4;
-  margin-top: 0;
+  margin-top: auto;
 }
 body.auth-page.register-page .auth-stage,
 body.auth-page.register-page .auth-card-zone {
@@ -416,13 +428,17 @@ body.auth-page.register-page .auth-card-zone {
   }
 }
 
-/* Final registration artwork rule: stable crop in RTL and LTR, no competing responsive !important override. */
+/* Final registration artwork rule: match login page framing in RTL and LTR. */
 body.auth-page.register-page > .auth-stage > .auth-photo {
   background-attachment: scroll !important;
-  background-size: min(100vw, 2048px) auto !important;
-  background-position: center top !important;
+  background-size: cover !important;
+  background-position: center center !important;
   background-repeat: no-repeat !important;
 }
 @media (max-width: 899px) {
-  body.auth-page.register-page > .auth-stage > .auth-photo { background-attachment: scroll !important; background-size: auto 100svh !important; background-position: center top !important; }
+  body.auth-page.register-page > .auth-stage > .auth-photo {
+    background-attachment: scroll !important;
+    background-size: cover !important;
+    background-position: 62% center !important;
+  }
 }

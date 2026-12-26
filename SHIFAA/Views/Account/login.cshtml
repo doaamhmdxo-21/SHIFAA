@@ -16,11 +16,11 @@
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&amp;display=swap" rel="stylesheet" />
-    <link href="~/css/main-style.css" rel="stylesheet" />
-    <link href="~/css/responsive.css" rel="stylesheet" />
-    <link href="~/css/auth-layout-fix.css" rel="stylesheet" />
-    <link href="~/css/workflow-ui.css" rel="stylesheet" />
-    <link href="~/css/language-ui.css" rel="stylesheet" />
+    <link href="~/css/main-style.css" rel="stylesheet" asp-append-version="true" />
+    <link href="~/css/responsive.css" rel="stylesheet" asp-append-version="true" />
+    <link href="~/css/auth-layout-fix.css" rel="stylesheet" asp-append-version="true" />
+    <link href="~/css/workflow-ui.css" rel="stylesheet" asp-append-version="true" />
+    <link href="~/css/language-ui.css" rel="stylesheet" asp-append-version="true" />
 </head>
 <body class="auth-page">
     <header class="navbar">
@@ -78,7 +78,6 @@
                     <p class="auth-switch">
                         لسه معندكش حساب؟ <a class="link" asp-controller="Account" asp-action="register">إنشاء حساب جديد</a>
                     </p>
-                    <p class="auth-note">على جهاز مشترك؟ سجّل خروجك بعد الانتهاء لحماية بياناتك.</p>
                 </form>
             </div>
         </section>

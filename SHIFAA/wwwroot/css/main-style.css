@@ -816,9 +816,12 @@ body {
    الصورة الأصلية التي اختارتها صاحبة المشروع هي خلفية كل صفحات الحساب.
    ---------------------------------------------------------- */
 .auth-page .navbar {
-  z-index: 5;
-  background: rgba(9, 35, 48, 0.94);
-  border-bottom: 1px solid rgba(255,255,255,.12);
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid rgba(20, 55, 70, 0.08);
+  box-shadow: 0 6px 24px rgba(16, 45, 60, 0.045);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
 .auth-stage {
